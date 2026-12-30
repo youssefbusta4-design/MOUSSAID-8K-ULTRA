@@ -1,0 +1,4 @@
+-dontwarn androidx.media3.**
+-dontwarn org.xmlpull.v1.**
+-keep class com.moussaid.ultra8k.model.** { *; }
+-keep class com.moussaid.ultra8k.MainActivity { *; }
